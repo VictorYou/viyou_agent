@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Interface</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Agent Interface</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Agent Control</h2>
+            <form id="agent-form">
+                <label for="command">Enter Command:</label>
+                <input type="text" id="command" name="command" required>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+        <section id="response">
+            <h2>Response</h2>
+            <div id="response-output"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
